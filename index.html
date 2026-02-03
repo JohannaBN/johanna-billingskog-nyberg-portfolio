@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Johanna Billingskog Nyberg — Portfolio</title>
+  <meta name="description" content="Kreativ portfolio — grafisk design, foto, video & webbdesign">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <meta property="og:title" content="Johanna Billingskog Nyberg — Portfolio">
+  <meta property="og:description" content="Kreativ portfolio — webb, varumärke, content & sociala medier">
+  <meta property="og:image" content="assets/images/johanna.jpeg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" aria-label="Huvudnavigering">
+    <button class="nav-toggle" aria-expanded="false" aria-label="Meny">
+      <span class="nav-toggle-line"></span>
+      <span class="nav-toggle-line"></span>
+    </button>
+    <div class="nav-menu">
+      <a href="#arbete" class="nav-link">Arbete</a>
+      <a href="#helhetsprojekt" class="nav-link">Helhetsprojekt</a>
+      <a href="#om" class="nav-link">Om</a>
+      <a href="#jonisgarden" class="nav-link">Jönisgården</a>
+      <a href="#media" class="nav-link">Media</a>
+      <a href="#kontakt" class="nav-link">Kontakt</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <h1 class="hero-name" data-magnetic>
+        <span class="hero-word"><span class="hero-letter" data-char="J">J</span><span class="hero-letter" data-char="o">o</span><span class="hero-letter" data-char="h">h</span><span class="hero-letter" data-char="a">a</span><span class="hero-letter" data-char="n">n</span><span class="hero-letter" data-char="n">n</span><span class="hero-letter" data-char="a">a</span></span>
+        <span class="hero-word"><span class="hero-letter" data-char="B">B</span><span class="hero-letter" data-char="i">i</span><span class="hero-letter" data-char="l">l</span><span class="hero-letter" data-char="l">l</span><span class="hero-letter" data-char="i">i</span><span class="hero-letter" data-char="n">n</span><span class="hero-letter" data-char="g">g</span><span class="hero-letter" data-char="s">s</span><span class="hero-letter" data-char="k">k</span><span class="hero-letter" data-char="o">o</span><span class="hero-letter" data-char="g">g</span></span>
+        <span class="hero-word"><span class="hero-letter" data-char="N">N</span><span class="hero-letter" data-char="y">y</span><span class="hero-letter" data-char="b">b</span><span class="hero-letter" data-char="e">e</span><span class="hero-letter" data-char="r">r</span><span class="hero-letter" data-char="g">g</span></span>
+      </h1>
+      <div class="hero-tagline">
+        <span class="tagline-static">Jag jobbar med</span>
+        <span class="tagline-rotate" aria-live="polite"></span>
+        <span class="tagline-cursor" aria-hidden="true">|</span>
+        <span class="tagline-emoji" aria-hidden="true">&#x1F3A8;</span>
+      </div>
+    </div>
+    <a href="#arbete" class="hero-scroll" aria-label="Scrolla ner">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 5v14M5 12l7 7 7-7"/>
+      </svg>
+    </a>
+  </section>
+
+  <!-- Portfolio -->
+  <section class="portfolio" id="arbete">
+    <div class="portfolio-header">
+      <h2 class="section-title reveal">Arbete</h2>
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="all">Allt</button>
+        <button class="filter-btn" data-filter="webb">Webb</button>
+        <button class="filter-btn" data-filter="sociala-medier">Sociala medier</button>
+        <button class="filter-btn" data-filter="video">Video</button>
+      </div>
+    </div>
+
+    <div class="grid">
+
+      <!-- Webb -->
+      <article class="grid-item reveal" data-category="webb" data-index="0">
+        <div class="grid-item-img" style="aspect-ratio: 16/10;">
+          <img src="assets/images/malva-iris01.png" alt="Malva & Iris" loading="lazy">
+        </div>
+        <div class="grid-item-overlay">
+          <span class="grid-item-title">Malva &amp; Iris</span>
+          <span class="grid-item-tag">Webb</span>
+        </div>
+      </article>
+
+      <article class="grid-item reveal" data-category="webb" data-index="1">
+        <div class="grid-item-img" style="aspect-ratio: 16/10;">
+          <img src="assets/images/gamla-banken.png" alt="Gamla Banken Coworking" loading="lazy">
+        </div>
+        <div class="grid-item-overlay">
+          <span class="grid-item-title">Gamla Banken Coworking</span>
+          <span class="grid-item-tag">Webb</span>
+        </div>
+      </article>
+
+      <!-- Sociala medier -->
+      <article class="grid-item grid-item--social reveal" data-category="sociala-medier" data-index="2">
+        <div class="grid-item-img" style="aspect-ratio: 1/1;">
+          <img src="assets/images/jonisgarden-instagram.png" alt="Jönisgården Instagram" loading="lazy">
+          <div class="grid-item-tint">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><path d="M17.5 6.5h.01"/></svg>
+          </div>
+        </div>
+        <div class="grid-item-overlay">
+          <span class="grid-item-title">Jönisgården</span>
+          <span class="grid-item-tag">Instagram</span>
+        </div>
+      </article>
+
+      <article class="grid-item grid-item--social reveal" data-category="sociala-medier" data-index="3">
+        <div class="grid-item-img" style="aspect-ratio: 1/1;">
+          <img src="assets/images/gamla-banken-instagram.png" alt="Gamla Banken Instagram" loading="lazy">
+          <div class="grid-item-tint">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><path d="M17.5 6.5h.01"/></svg>
+          </div>
+        </div>
+        <div class="grid-item-overlay">
+          <span class="grid-item-title">Gamla Banken</span>
+          <span class="grid-item-tag">Instagram</span>
+        </div>
+      </article>
+
+      <!-- Video -->
+      <article class="grid-item reveal" data-category="video" data-index="4">
+        <div class="grid-item-img" style="background-color: #5F7C50; aspect-ratio: 16/9;">
+          <div class="grid-item-placeholder grid-item-placeholder--social">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="#fff"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.5 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+          </div>
+        </div>
+        <div class="grid-item-overlay">
+          <span class="grid-item-title">Jönisgården</span>
+          <span class="grid-item-tag">YouTube</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Helhetsprojekt -->
+  <div class="holistic-wrap">
+  <section class="holistic" id="helhetsprojekt">
+    <div class="holistic-content">
+      <h2 class="section-title reveal">Helhetsprojekt</h2>
+      <p class="holistic-intro reveal">Projekt där jag jobbat med helheten &mdash; från webb och varumärke till content, sociala medier och tonalitet.</p>
+
+      <div class="holistic-grid">
+        <article class="holistic-card reveal">
+          <div class="holistic-card-img" style="background-color: #182825;">
+            <img src="assets/images/gamla-banken.png" alt="Gamla Banken Coworking" loading="lazy">
+          </div>
+          <div class="holistic-card-body">
+            <h3 class="holistic-card-title">Gamla Banken Coworking</h3>
+            <p class="holistic-card-desc">Kreativt coworking space i hjärtat av Gagnef, inrymt i en gammal bankbyggnad. Ansvarig för hela den digitala närvaron.</p>
+            <div class="holistic-card-tags">
+              <span class="holistic-tag">Webb</span>
+              <span class="holistic-tag">Varumärke</span>
+              <span class="holistic-tag">Content</span>
+              <span class="holistic-tag">Sociala medier</span>
+              <span class="holistic-tag">Tonalitet</span>
+              <span class="holistic-tag">Marknadsföring</span>
+            </div>
+            <div class="holistic-card-links">
+              <a href="https://www.gamlabanken.work/" target="_blank" rel="noopener" class="holistic-card-link" data-cursor="link">Webbplatsen &rarr;</a>
+              <a href="https://www.instagram.com/gamlabankencoworking/" target="_blank" rel="noopener" class="holistic-card-link" data-cursor="link">Instagram &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="holistic-card reveal">
+          <div class="holistic-card-img" style="background-color: #5F7C50;">
+            <img src="assets/images/jonisgarden.jpg" alt="Jönisgården" loading="lazy" style="object-position: center 35%;">
+          </div>
+          <div class="holistic-card-body">
+            <h3 class="holistic-card-title">Jönisgården</h3>
+            <p class="holistic-card-desc">Vår gård i Gagnef &mdash; renovering, lantbruk och familjeliv. Byggt varumärke och digital närvaro från grunden.</p>
+            <div class="holistic-card-tags">
+              <span class="holistic-tag">YouTube</span>
+              <span class="holistic-tag">Varumärke</span>
+              <span class="holistic-tag">Content</span>
+              <span class="holistic-tag">Sociala medier</span>
+              <span class="holistic-tag">Tonalitet</span>
+              <span class="holistic-tag">Marknadsföring</span>
+            </div>
+            <div class="holistic-card-links">
+              <a href="https://www.instagram.com/jonisgarden/" target="_blank" rel="noopener" class="holistic-card-link" data-cursor="link">Instagram &rarr;</a>
+              <a href="https://www.youtube.com/@Jönisgården-LJ" target="_blank" rel="noopener" class="holistic-card-link" data-cursor="link">YouTube &rarr;</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  </div>
+
+  <!-- About -->
+  <section class="about" id="om">
+    <div class="about-content reveal">
+      <div class="about-photo-wrap">
+        <img src="assets/images/johanna.jpeg" alt="Johanna Billingskog Nyberg" class="about-photo">
+      </div>
+      <h2 class="section-title">Om</h2>
+      <p class="about-text">
+        Kreatör baserad i Gagnef med en passion för visuellt berättande.
+        Jag rör mig fritt mellan grafisk design, fotografi, rörlig bild och
+        webbdesign &mdash; alltid med ett öga för detaljer och ett annat för det oväntade.
+      </p>
+      <div class="about-links">
+        <a href="mailto:johanna@billingskognyberg.se" class="about-link" data-cursor="link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          johanna@billingskognyberg.se
+        </a>
+        <a href="https://www.linkedin.com/in/johanna-billingskog-nyberg" target="_blank" rel="noopener" class="about-link" data-cursor="link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Jönisgården -->
+  <section class="jonisgarden" id="jonisgarden">
+    <div class="jonisgarden-content">
+      <div class="jonisgarden-header reveal">
+        <h2 class="section-title">Jönisgården</h2>
+        <p class="jonisgarden-desc">
+          Vår gård i Gagnef &mdash; renovering, lantbruk, familjeliv och allt däremellan.
+          Följ resan på Instagram och YouTube.
+        </p>
+      </div>
+
+      <div class="jonisgarden-stats reveal">
+        <div class="jonisgarden-stat">
+          <span class="jonisgarden-stat-number">1 100+</span>
+          <span class="jonisgarden-stat-label">YouTube-prenumeranter</span>
+        </div>
+      </div>
+
+      <div class="jonisgarden-links reveal">
+        <a href="https://www.youtube.com/@Jönisgården-LJ" target="_blank" rel="noopener" class="jonisgarden-link jonisgarden-link--yt" data-cursor="link">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.5 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+          <span>YouTube</span>
+        </a>
+        <a href="https://www.instagram.com/jonisgarden/" target="_blank" rel="noopener" class="jonisgarden-link jonisgarden-link--ig" data-cursor="link">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><path d="M17.5 6.5h.01"/></svg>
+          <span>Instagram</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Press / I media -->
+  <div class="press-wrap">
+  <section class="press" id="media">
+    <div class="press-content">
+      <h2 class="section-title reveal">I media</h2>
+      <div class="press-grid">
+
+        <a href="https://www.nyaludvikatidning.se/2023-12-16/paret-fann-sin-dromgard-da-fick-love-36-en-stroke" target="_blank" rel="noopener" class="press-card reveal" data-cursor="link">
+          <div class="press-card-img">
+            <img src="https://static.bonniernews.se/ba/c587c2d0-c80b-4b6c-b161-5a69de3ebc60.jpeg?width=800&format=pjpg&auto=avif" alt="Paret fann sin drömgård" loading="lazy">
+          </div>
+          <div class="press-card-info">
+            <span class="press-card-source">Nya Ludvika Tidning</span>
+            <h3 class="press-card-title">Paret fann sin drömgård &ndash; då fick Love, 36, en stroke</h3>
+            <span class="press-card-date">16 december 2023</span>
+          </div>
+        </a>
+
+        <a href="https://www.siljannews.se/gagnef/gamla-banken-blir-samlingsplats-for-hemmajobbare/" target="_blank" rel="noopener" class="press-card reveal" data-cursor="link">
+          <div class="press-card-img">
+            <img src="https://admin.siljannews.se/wp-content/uploads/2023/11/Johanna-och-Love-Billingskog-Nyberg-Little-Smutron-Gamla-Banken-scaled.jpg" alt="Johanna och Love i Gamla Banken" loading="lazy">
+          </div>
+          <div class="press-card-info">
+            <span class="press-card-source">Siljan News</span>
+            <h3 class="press-card-title">Gamla banken blir samlingsplats för hemmajobbare</h3>
+            <span class="press-card-date">15 november 2023</span>
+          </div>
+        </a>
+
+        <a href="https://www.siljannews.se/naringsliv/nytt-litet-smultronstalle-i-byn/" target="_blank" rel="noopener" class="press-card reveal" data-cursor="link">
+          <div class="press-card-img">
+            <img src="https://admin.siljannews.se/wp-content/uploads/2022/11/Little-Smultron2.jpg" alt="Little Smultron i Gagnef" loading="lazy">
+          </div>
+          <div class="press-card-info">
+            <span class="press-card-source">Siljan News</span>
+            <h3 class="press-card-title">Nytt litet smultronställe i byn</h3>
+            <span class="press-card-date">27 november 2022</span>
+          </div>
+        </a>
+
+        <a href="https://www.avestatidning.com/2017-05-31/smultron-butiken-slar-upp-sina-dorrar" target="_blank" rel="noopener" class="press-card reveal" data-cursor="link">
+          <div class="press-card-img press-card-img--placeholder" style="background-color: var(--color-silk);">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8M15 18h-5"/></svg>
+          </div>
+          <div class="press-card-info">
+            <span class="press-card-source">Avesta Tidning</span>
+            <h3 class="press-card-title">Smultron-butiken slår upp sina dörrar</h3>
+            <span class="press-card-date">31 maj 2017</span>
+          </div>
+        </a>
+
+        <a href="https://www.norrteljetidning.se/2015-04-06/grafiska-monster-och-retrodesign-i-funkistvaan" target="_blank" rel="noopener" class="press-card reveal" data-cursor="link">
+          <div class="press-card-img">
+            <img src="https://static.bonniernews.se/ba/HosR_k-rOwteYw6sw0b42bcGsPk.jpeg?crop=1380%2C776%2Cx0%2Cy1&width=980&format=pjpg&auto=avif" alt="Grafiska mönster och retrodesign" loading="lazy">
+          </div>
+          <div class="press-card-info">
+            <span class="press-card-source">Norrtelje Tidning / TT</span>
+            <h3 class="press-card-title">Grafiska mönster och retrodesign i funkistvåan</h3>
+            <span class="press-card-date">6 april 2015</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer" id="kontakt">
+    <div class="footer-content">
+      <p class="footer-text">
+        <span class="footer-greeting"></span>
+      </p>
+      <a href="mailto:johanna@billingskognyberg.se" class="footer-email" data-cursor="link">johanna@billingskognyberg.se</a>
+      <p class="footer-copy">&copy; 2026 Johanna Billingskog Nyberg</p>
+    </div>
+  </footer>
+
+  <!-- Project Modal -->
+  <div class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-container">
+      <button class="modal-close" aria-label="Stäng">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="modal-body">
+        <div class="modal-gallery">
+          <div class="modal-gallery-main">
+            <div class="modal-gallery-placeholder">
+              <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+            </div>
+          </div>
+          <button class="modal-gallery-prev" aria-label="Föregående bild">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button class="modal-gallery-next" aria-label="Nästa bild">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+          <div class="modal-gallery-dots"></div>
+        </div>
+        <div class="modal-info">
+          <span class="modal-tag"></span>
+          <h3 class="modal-title"></h3>
+          <p class="modal-desc"></p>
+          <a href="#" class="modal-link" data-cursor="link" style="display:none;">Se projekt &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
